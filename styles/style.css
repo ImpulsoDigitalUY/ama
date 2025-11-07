@@ -1,0 +1,92 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Hero */
+.hero {
+  background: url('../assets/fondo.jpg') center/cover no-repeat;
+  height: 90vh;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Servicios */
+.service-card {
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+.price {
+  font-weight: 600;
+  color: #b4975a;
+  font-size: 1.1rem;
+}
+
+/* Galería */
+.galeria img {
+  transition: transform 0.3s ease;
+}
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* Reels */
+.mockup-reel {
+  background: #fff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+.contacto {
+  background-color: #b4975a;
+}
+.contacto a.btn {
+  border-radius: 30px;
+  font-weight: 500;
+}
+.contacto a.btn:hover {
+  background-color: #fff;
+  color: #b4975a;
+}
+/* Sección de mapa */
+.map-container iframe {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+/* Formulario de agenda */
+#agenda form {
+  transition: all 0.3s ease;
+}
+#agenda form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  }
+
+  /* Espaciado en mobile */
+@media (max-width: 768px) {
+  #agenda .row {
+    text-align: center;
+  }
+  #agenda form {
+    margin-bottom: 2rem;
+  }
+}
